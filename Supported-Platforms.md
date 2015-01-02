@@ -8,7 +8,8 @@ tested with following USB<->RS232 adapter chips:
 ***
 tested with following operating systems:
 - Windows 7 Professional SP1
-- MacOSX 10.10.1
-- Windows Vista Home Basic SP2 (under VirtualPC on MacOSX 10.10.1)
+- Windows Vista Home Basic SP2
+- MacOSX 10.10.1 (Yosemite)
+- 
 
 Please add to the above lists if you can verify new setups - else please drop me a note with the details. Thanks a lot in advance! 
