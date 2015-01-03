@@ -13,4 +13,6 @@ The usage is as follows:
     -j    don't jump to flash after upload (default: jump to flash)
     -q    don't prompt for <return> prior to exit (default: prompt)
 
-Note: Windows commandline ('cmd') requires a path on a mounted drive, i.e. path to the tool has to start with 'C:ß', 'D:\' or similar. So either copy the tool to a mounted drive or use 'connect network drive' to assign a drive letter. No such limitation exists for POSIX.
+Notes: 
+* Windows commandline ('cmd') requires a path on a mounted drive, i.e. path to the tool has to start with 'C:ß', 'D:\' or similar. So either copy the tool to a mounted drive or use 'connect network drive' to assign a drive letter. No such limitation exists for POSIX
+* access to the comm-port may be restricted under Linux, see [here](https://bugs.launchpad.net/ubuntu/+source/gtkterm/+bug/949597)
