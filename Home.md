@@ -9,6 +9,6 @@ Notes:
 - the STM8 bootloader has to be enabled for uploading code
   - for a virgin device this is automatically the case
   - uploading code via STM8_serial_flasher activates the BSL by default (see 'usage')
-  - for other devices the BSL can be enabled via the free "ST Visual Programmer“ tool (Windows only) by STM
-- the STM8 bootloader protocol is described in application note UM0560, wich is available from the STM homepage. The STM32 uses a very similar communication protocol, so adapting the flasher tool for STM32 should be straightforward. However, I have no board available, but please feel free to go ahead...
-- this software includes some RAM code by STM, which is required for flash programming. This code was copied from the freely available "Flash Loader Demonstrator" by STM. All rights of this RAM code remain with STM.
+  - for other devices the BSL can be enabled via the free "[ST Visual Programmer](http://www.st.com/web/en/catalog/tools/PF210568)" tool (Windows only) by STM
+- the STM8 bootloader protocol is described in application note [UM0560](http://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&sqi=2&ved=0CCkQFjAB&url=http%3A%2F%2Fwww.st.com%2Fst-web-ui%2Fstatic%2Factive%2Fen%2Fresource%2Ftechnical%2Fdocument%2Fuser_manual%2FCD00201192.pdf&ei=z2OoVNOkBMWuPPH6gNgG&usg=AFQjCNHUIuiAq3XTGy9Fr6E5lZen-wqhkw&bvm=bv.82001339,d.ZWU) by STM. The STM32 uses a very similar communication protocol, so adapting the flasher tool for STM32 should be straightforward. However, I have no board available, but please feel free to go ahead...
+- this software includes some RAM code by STM, which is required for flash programming. This code was copied from the freely available "[Flash Loader Demonstrator](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257525?s_searchtype=keyword)" tool by STM. All rights to the contained RAM code remain with STM.
