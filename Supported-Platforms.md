@@ -10,5 +10,6 @@ tested with following operating systems:
 - Windows 7 Professional SP1
 - Windows Vista Home Basic SP2
 - MacOSX 10.10.1 (Yosemite)
+- Ubuntu 14.04 LTS
 
 Please add to the above lists if you can verify new setups - else please drop me a note with the details. Thanks a lot in advance! 
