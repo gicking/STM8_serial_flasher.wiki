@@ -1,4 +1,4 @@
-call this program from the command line or via command batchfile using the following syntax. For details on The "STM8 serial flasher" is a commandline tool without GUI (yet). If you feel inclined to develop a GUI, please go ahead! 
+call this program from the command line using the following syntax. For details on The "STM8 serial flasher" is a commandline tool without GUI (yet). If you feel inclined to develop a GUI, please go ahead! 
 
 The usage is as follows:
 
@@ -14,6 +14,6 @@ The usage is as follows:
     -q    don't prompt for <return> prior to exit (default: prompt)
 
 Notes: 
-* Windows commandline ('cmd') requires a path on a mounted drive, i.e. path to the tool has to start with 'C:ß', 'D:\' or similar. So either copy the tool to a mounted drive or use 'connect network drive' to assign a drive letter. No such limitation exists for POSIX
-* access to the comm-port may be too restricted under Linux. For enabling access see [here](https://bugs.launchpad.net/ubuntu/+source/gtkterm/+bug/949597)
-* double clicking of script execution may be disabled. For enabling see [here](https://www.youtube.com/watch?v=Hf5xDsiJdmw)
+* Windows commandline ('cmd') requires a path on a mounted drive, i.e. path to the tool has to start with 'C:\', 'D:\' or similar. So either copy the tool to a mounted drive or use 'connect network drive' to assign a drive letter. This limitation does not apply to POSIX operating systems
+* access to the comm-port can be prohibited under Linux. To grant access rights see [here](https://bugs.launchpad.net/ubuntu/+source/gtkterm/+bug/949597)
+* script execution via double clicks may be disabled under Linux. For enabling see [here](https://www.youtube.com/watch?v=Hf5xDsiJdmw)
