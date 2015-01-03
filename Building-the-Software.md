@@ -11,14 +11,9 @@ use any of the below options for building the tool:
 
 ***
 
-### MacOSX
+### MacOS X & Linux
 use any of the below options for building the tool:
 * open terminal and change to the project directory. Then type "make"
-* double-click '_compile.command' script in Finder window. Requires gcc and make to be installed and in PATH. May require some modifications to the script and makefile
-
-***
-
-### Linux
-use any of the below options for building the tool:
-* open terminal and change to the project directory. Then type "make"
-* double-click '_compile.sh' script in File Manager. Requires gcc and make to be installed and in PATH. May require some modifications to the script, the makefile, and enabling of script execution (see [here](https://www.youtube.com/watch?v=Hf5xDsiJdmw))
+* double-click '_compile.command' script in Finder window. Requires gcc and make to be installed and in PATH
+  * may require some modifications to the script and makefile
+  * under Linux script execution via double-click may be disabled. For enabling see [here](https://www.youtube.com/watch?v=Hf5xDsiJdmw)
