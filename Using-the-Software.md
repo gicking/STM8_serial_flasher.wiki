@@ -15,4 +15,5 @@ The usage is as follows:
 
 Notes: 
 * Windows commandline ('cmd') requires a path on a mounted drive, i.e. path to the tool has to start with 'C:ß', 'D:\' or similar. So either copy the tool to a mounted drive or use 'connect network drive' to assign a drive letter. No such limitation exists for POSIX
-* access to the comm-port may be restricted under Linux, see [here](https://bugs.launchpad.net/ubuntu/+source/gtkterm/+bug/949597)
+* access to the comm-port may be too restricted under Linux. For enabling access see [here](https://bugs.launchpad.net/ubuntu/+source/gtkterm/+bug/949597)
+* double clicking of script execution may be disabled. For enabling see [here](https://www.youtube.com/watch?v=Hf5xDsiJdmw)
