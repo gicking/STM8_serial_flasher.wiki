@@ -25,13 +25,13 @@ Tools with similar functionality are:
 
   - for other devices the BSL can be re-enabled via the free [ST Visual Programmer](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF210568?s_searchtype=keyword) application (Windows only) by STM
 
-  - _STM8_serial_flasher_ by default activates the BSL after upload (see page xxx'usage') 
+  - _STM8_serial_flasher_ by default activates the BSL after upload (see page [usage](https://github.com/gicking/STM8_serial_flasher/wiki/Using-the-Software)) 
 
 - the BSL can be entered only within 1s after reset. Reset can be triggered manually (reset button), via DTR (requires connection of DTR to STM8 RST pin), or via Raspberry Pi pin GPIO18 (see setup on xxx)
 
 - the BSL is supported by all STM8 UARTs. However, some are configured for "reply mode", which assumes a single-wire (e.g. LIN) interface with a "Rx echo" for each sent byte.
 
-  - in case of dual wires (as in page xxx), _STM8_serial_flasher_ has to echo each received byte individually, which leads to a much reduces upload speed. For options see page xxx
+  - in case of dual wires (as in page xxx), _STM8_serial_flasher_ has to echo each received byte individually, which leads to a much reduces upload speed. For options see page [usage](https://github.com/gicking/STM8_serial_flasher/wiki/Using-the-Software)
 
   - for an overview of STM8 devices and UART modes see the [BSL reference](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/CD00201192.pdf)
 
