@@ -15,9 +15,9 @@ Tools with similar functionality are:
 
 **Notes:**
 
-- the popular [STM8 Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) connects to the PC via SWIM (=debug) interface, so an additional USB<->UART adapter is required, e.g. [UM232R](http://de.farnell.com/ftdi/um232r/evaluationskit-usb-uart-ttl-ft232rl/dp/1146036?ost=UM232R), which is connected to the CNx pins (see page xxx)
+- the popular [STM8 Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) connects to the PC via SWIM (=debug) interface, so an additional USB<->UART adapter is required, e.g. [UM232R](http://de.farnell.com/ftdi/um232r/evaluationskit-usb-uart-ttl-ft232rl/dp/1146036?ost=UM232R), which is connected to the CNx pins (see [hardware setup](https://github.com/gicking/STM8_serial_flasher/wiki/Hardware-Setup))
 
-- exception is the [Raspberry Pi](https://www.raspberrypi.org) or similar “embedded PCs“ with direct access to UART pins at the GPIO connector. For hardware setup see page xxx
+- exception is the [Raspberry Pi](https://www.raspberrypi.org) or similar “embedded PCs“ with direct access to UART pins at the GPIO connector. For hardware setup see page [hardware setup](https://github.com/gicking/STM8_serial_flasher/wiki/Hardware-Setup).
 
 - the STM8 ROM bootloader (=BSL) must be enables for uploading new code 
 
@@ -27,11 +27,11 @@ Tools with similar functionality are:
 
   - _STM8_serial_flasher_ by default activates the BSL after upload (see page [usage](https://github.com/gicking/STM8_serial_flasher/wiki/Using-the-Software)) 
 
-- the BSL can be entered only within 1s after reset. Reset can be triggered manually (reset button), via DTR (requires connection of DTR to STM8 RST pin), or via Raspberry Pi pin GPIO18 (see setup on xxx)
+- the BSL can be entered only within 1s after reset. Reset can be triggered manually (reset button), via DTR (requires connection of DTR to STM8 RST pin), or via Raspberry Pi pin GPIO18 (see page [hardware setup](https://github.com/gicking/STM8_serial_flasher/wiki/Hardware-Setup))
 
 - the BSL is supported by all STM8 UARTs. However, some are configured for "reply mode", which assumes a single-wire (e.g. LIN) interface with a "Rx echo" for each sent byte.
 
-  - in case of dual wires (as in xxx), _STM8_serial_flasher_ has to echo each received byte individually, which leads to a much reduces upload speed. For options see page [usage](https://github.com/gicking/STM8_serial_flasher/wiki/Using-the-Software)
+  - in case of dual wires (as shown in [hardware setup](https://github.com/gicking/STM8_serial_flasher/wiki/Hardware-Setup)), _STM8_serial_flasher_ has to echo each received byte individually, which leads to a much reduces upload speed. For options see page [usage](https://github.com/gicking/STM8_serial_flasher/wiki/Using-the-Software)
 
   - for an overview of STM8 devices and UART modes see the [BSL reference](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/CD00201192.pdf)
 
