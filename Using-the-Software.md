@@ -16,7 +16,7 @@ _STM8_serial_flasher_ is a commandline tool without graphical interface (yet). T
 *Examples:* 
 
 - Raspberry Pi and STM8 Discovery Board via UART pins and automatic reset via GPIO18 (see [hardware setup](https://github.com/gicking/STM8_serial_flasher/wiki/Hardware-Setup)):
-STM8_serial_flasher -p /dev/ttyAMA0 -b 57600 -u 2 -f main.hex -r -q -Q
+`STM8_serial_flasher -p /dev/ttyAMA0 -b 57600 -u 2 -f main.hex -r -q -Q`
 
 - Raspberry Pi or Linux workstation and STM8 `muBoard` via USB and manual reset:
 STM8_serial_flasher -p /dev/ttyUSB0 -f main.hex -q
