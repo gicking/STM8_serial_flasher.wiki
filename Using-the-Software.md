@@ -4,8 +4,8 @@ _STM8_serial_flasher_ is a commandline tool without graphical interface (yet). T
 
     -h    print help
     -p    name of communication port (default: list all ports and query)
-    -b    communication baudrate in Baud (default: 250000)
-    -u    UART mode: 0=2-wire duplex, 1=2-wire reply, 2=1-wire reply (default: 0)
+    -b    communication baudrate in Baud (default: 230400)
+    -u    UART mode: 0=duplex, 1=1-wire reply, 2=2-wire reply (default: duplex)
     -f    name of s19 or intel-hex file to flash (default: none)
     -r    reset STM8 via DTR line (USB/RS232) or pin GPIO18 (Raspi) (default: skip)
     -x    don't enable ROM bootloader after upload (default: enable)
