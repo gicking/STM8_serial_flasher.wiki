@@ -13,7 +13,12 @@ _STM8_serial_flasher_ is a commandline tool without graphical interface (yet). T
     -Q    prompt for <return> prior to upload (default: prompt)
     -q    don't prompt for <return> prior to exit (default: prompt)
 
-**notes:** 
+*Examples:* 
+
+
+
+
+*Notes:*
 
 - Windows commandline ('cmd') requires a path on a mounted drive, i.e. path to the tool has to start with 'C:\', 'D:\' or similar. So either copy the tool to a mounted drive or use 'connect network drive' to assign a drive letter. This limitation does not apply to POSIX operating systems
 
