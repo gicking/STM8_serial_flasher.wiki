@@ -1,14 +1,40 @@
 # Welcome to the "STM8 serial flasher" wiki!
 
-This tool allows to upload hexfiles to the STM8 microcontroller via USB using the built-in ROM bootloader (BSL). It provides a similar functionality as the "Flash Loader Demonstrator" by STMicroelectronics (STM), but should support all Windows and Posix operating systems (see [supported platforms](https://github.com/gicking/STM8_serial_flasher/wiki/Supported-Platforms)).
+## License / Disclaimer
+- _STM8_serial_flasher_ and it's source code is distributed under the Apache License Version 2.0 (see [License](https://github.com/gicking/STM8_serial_flasher/blob/master/LICENSE))
 
-See other Wiki pages for instructions on [building](https://github.com/gicking/STM8_serial_flasher/wiki/Building-the-Software) and [using](https://github.com/gicking/STM8_serial_flasher/wiki/Using-the-Software) the software. Have fun! ![:-)](http://fun.resplace.net/Emoticons/LOLLaughingOutLoad/LOL.gif)
+- exception is some RAM code by STM, which is required for flash programming. This code was copied from the _Flash Loader Demonstrator_ application by STM. All rights to this RAM code remain with STM. 
 
-Notes:
-- for the popular [STM8 Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1532/PF247087?sc=stm8s-discovery#) an additional UART->USB adapter is required (e.g. see UM232R by [Farnell](http://www.farnell.com)), since the board connects to the PC only via SWIM (=debug interface)
-- the STM8 bootloader has to be enabled for uploading code
-  - for a virgin device this is automatically the case
-  - uploading code via STM8_serial_flasher activates the BSL by default (see 'usage')
-  - for other devices the BSL can be enabled via the free "[ST Visual Programmer](http://www.st.com/web/en/catalog/tools/PF210568)" tool (Windows only) by STM
-- the STM8 bootloader protocol is described in application note [UM0560](http://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&sqi=2&ved=0CCkQFjAB&url=http%3A%2F%2Fwww.st.com%2Fst-web-ui%2Fstatic%2Factive%2Fen%2Fresource%2Ftechnical%2Fdocument%2Fuser_manual%2FCD00201192.pdf&ei=z2OoVNOkBMWuPPH6gNgG&usg=AFQjCNHUIuiAq3XTGy9Fr6E5lZen-wqhkw&bvm=bv.82001339,d.ZWU) by STM. The STM32 uses a very similar communication protocol, so adapting the flasher tool for STM32 should be straightforward. However, I have no board available, but please feel free to go ahead...
-- this software includes some RAM code by STM, which is required for flash programming. This code was copied from the freely available "[Flash Loader Demonstrator](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257525?s_searchtype=keyword)" tool by STM. All rights to the contained RAM code remain with STM.
+## Overview
+_STM8_serial_flasher_ is an application for uploading hexfiles to the STM8 microcontroller using the built-in ROM bootloader (BSL) via RS232/USB, or UART interface. It is compatible with Windows, MacOS X and all flavours of Linux, including Raspbian. For a list of tested configurations see [supported platforms](https://github.com/gicking/STM8_serial_flasher/wiki/Supported-Platforms).
+
+Tools with similar functionality are:
+- [_Flash Loader Demonstrator_](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257525?s_searchtype=keyword) by STM (Windows only)
+- [_stm8flasher_](http://sourceforge.net/p/oggstreamer/stm8flasher) by ottinger (Windows & Linux)
+- [_stm-serial-flasher_](https://github.com/Gamadril/stm-serial-flasher) by gamadril (Chrome)
+
+**Notes:**
+
+- the popular [STM8 Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) connects to the PC via SWIM (=debug) interface, so an additional USB<->UART adapter is required, e.g. [UM232R](http://de.farnell.com/ftdi/um232r/evaluationskit-usb-uart-ttl-ft232rl/dp/1146036?ost=UM232R), which is connected to the CNx pins (see page xxx)
+
+- exception is the [Raspberry Pi](https://www.raspberrypi.org) or similar “embedded PCs“ with direct access to UART pins at the GPIO connector. For hardware setup see page xxx
+
+- the STM8 ROM bootloader (=BSL) must be enables for uploading new code 
+
+  - for virgin devices (i.e. flash erased) the BSL is automatically enabled 
+
+  - for other devices the BSL can be re-enabled via the free [ST Visual Programmer](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF210568?s_searchtype=keyword) application (Windows only) by STM
+
+  - _STM8_serial_flasher_ by default activates the BSL after upload (see page xxx'usage') 
+
+- the BSL can be entered only within 1s after reset. Reset can be triggered manually (reset button), via DTR (requires connection of DTR to STM8 RST pin), or via Raspberry Pi pin GPIO18 (see setup on xxx)
+
+- the BSL is supported by all STM8 UARTs. However, some are configured for "reply mode", which assumes a single-wire (e.g. LIN) interface with a "Rx echo" for each sent byte.
+
+  - in case of dual wires (as in page xxx), _STM8_serial_flasher_ has to echo each received byte individually, which leads to a much reduces upload speed. For options see page xxx
+
+  - for an overview of STM8 devices and UART modes see the [BSL reference](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/CD00201192.pdf)
+
+- for a full BSL documentation see [UM0560](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/CD00201192.pdf) by STM. The STM32 uses a very similar communication protocol, so adapting the flasher tool for STM32 should be straightforward. However, I have no board available, but please feel free to go ahead...
+
+See other Wiki pages for instructions on [building](https://github.com/gicking/STM8_serial_flasher/wiki/Building-the-Software), hardware setup, and [using](https://github.com/gicking/STM8_serial_flasher/wiki/Using-the-Software) the software. Have fun! ![:-)](http://fun.resplace.net/Emoticons/LOLLaughingOutLoad/LOL.gif)
