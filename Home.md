@@ -1,4 +1,4 @@
-# Welcome to the _STM8_serial_flasher_ wiki!
+# Welcome to the _STM8_serial_flasher_ Wiki!
 
 ## License / Disclaimer
 - _STM8_serial_flasher_ and it's source code is distributed under the Apache License Version 2.0 (see [License](https://github.com/gicking/STM8_serial_flasher/blob/master/LICENSE))
