@@ -1,19 +1,22 @@
-call this program from the command line using the following syntax. For details on The "STM8 serial flasher" is a commandline tool without GUI (yet). If you feel inclined to develop a GUI, please go ahead! 
+_STM8_serial_flasher_ is a commandline tool without graphical interface (yet). The application is called from the command line or via shell script using the following syntax:
 
-The usage is as follows:
+`STM8_serial_flasher [-h] [-p COMx] [-b BR] [-u mode] [-f file] [-r] [-x] [-j] [-Q] [-q]`
 
-`STM8_serial_flasher [-h] [-p COMx] [-b BR] [-r] [-f hexfile] [-j] [-q]`    
-
-    -h    print this help
+    -h    print help
     -p    name of communication port (default: list all ports and query)
-    -b    communication baudrate in Baud (default: 115200)
-    -r    use LIN reply mode (default: off)
-    -f    name of hexfile to flash (default: none)
+    -b    communication baudrate in Baud (default: 250000)
+    -u    UART mode: 0=2-wire duplex, 1=2-wire reply, 2=1-wire reply (default: 0)
+    -f    name of s19 or intel-hex file to flash (default: none)
+    -r    reset STM8 via DTR line (USB/RS232) or pin GPIO18 (Raspi) (default: skip)
     -x    don't enable ROM bootloader after upload (default: enable)
     -j    don't jump to flash after upload (default: jump to flash)
+    -Q    prompt for <return> prior to upload (default: prompt)
     -q    don't prompt for <return> prior to exit (default: prompt)
 
-Notes: 
-* Windows commandline ('cmd') requires a path on a mounted drive, i.e. path to the tool has to start with 'C:\', 'D:\' or similar. So either copy the tool to a mounted drive or use 'connect network drive' to assign a drive letter. This limitation does not apply to POSIX operating systems
-* access to the comm-port can be prohibited under Linux. To grant access rights see [here](https://bugs.launchpad.net/ubuntu/+source/gtkterm/+bug/949597)
-* script execution via double clicks may be disabled under Linux. For enabling see [here](https://www.youtube.com/watch?v=Hf5xDsiJdmw)
+**notes:** 
+
+- Windows commandline ('cmd') requires a path on a mounted drive, i.e. path to the tool has to start with 'C:\', 'D:\' or similar. So either copy the tool to a mounted drive or use 'connect network drive' to assign a drive letter. This limitation does not apply to POSIX operating systems
+
+- access to a comport may be prohibited under Linux. To grant access rights see [here](https://bugs.launchpad.net/ubuntu/+source/gtkterm/+bug/949597)
+
+- access to GPIO pins under Raspbian by default requires sudo access permissions. Until someone shows me a more elegant way, I use the simple "echo" method described [here](http://unix.stackexchange.com/questions/118716/unable-to-write-to-a-gpio-pin-despite-file-permissions-on-sys-class-gpio-gpio18)
