@@ -3,7 +3,7 @@
 ## License / Disclaimer
 - _STM8_serial_flasher_ and it's source code is distributed under the Apache License Version 2.0 (see [License](https://github.com/gicking/STM8_serial_flasher/blob/master/LICENSE))
 
-- exception is some RAM code by STM, which is required for flash programming. This code was copied from the _Flash Loader Demonstrator_ application by STM. All rights to this RAM code remain with STM. 
+- exception is some RAM code, which is required for flash programming. This code was copied from the free [_Flash Loader Demonstrator_](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257525?s_searchtype=keyword) by STM. All rights to this RAM code remain with STM. 
 
 ## Overview
 _STM8_serial_flasher_ is an application for uploading hexfiles to the STM8 microcontroller using the built-in ROM bootloader (BSL) via RS232/USB, or UART interface. It is compatible with Windows, MacOS X and all flavours of Linux, including Raspbian. For a list of tested configurations see [supported platforms](https://github.com/gicking/STM8_serial_flasher/wiki/Supported-Platforms).
