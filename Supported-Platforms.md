@@ -1,12 +1,13 @@
-Currently "STM8 serial flasher" has only been tested for some operating systems and USB<->RS232 adapters. However, since only standard COM-port routines are used, it should run without changes under all Win and POSIX platforms. In any case, below please find a list of tested operating systems and USB<->RS232 adapters. 
+Currently _STM8 serial flasher_ has only been tested for some operating systems and USB<->RS232 adapters. However, since only standard COM-port routines are used, it should run without changes under all Win and POSIX platforms. In any case, below please find a list of tested operating systems and USB<->RS232 adapters. 
 
 ***
 
 tested successfully with following operating systems:
 - Windows 7 Professional SP1
 - Windows Vista Home Basic SP2
-- MacOS X 10.10.1 (Yosemite)
+- MacOS X 10.10.1 and 10.10.3
 - Ubuntu 14.04 LTS
+- Raspberry Pi 1+2 Model B running Raspbian "Wheezy" (both USB and UART)
 
 ***
 
