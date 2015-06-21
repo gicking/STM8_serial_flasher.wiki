@@ -27,7 +27,7 @@ Tools with similar functionality are:
 
     - with the free [ST Visual Programmer](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF210568?s_searchtype=keyword) application (Windows only) by STM
 
-    - by uploading and running the STM8 program in subfolder "BSL_activate" using [stm8flash](https://github.com/vdudouyt/stm8flash) by Valentin Dudouyt (programmer via SWIM interface)
+    - by uploading and running the STM8 program in subfolder [BSL_activate](https://github.com/gicking/STM8_serial_flasher/tree/master/BSL_activate) using [stm8flash](https://github.com/vdudouyt/stm8flash) by Valentin Dudouyt (programmer via SWIM interface)
 
   - _STM8_serial_flasher_ by default activates the BSL after upload (see page [usage](https://github.com/gicking/STM8_serial_flasher/wiki/Using-the-Software)) 
 
