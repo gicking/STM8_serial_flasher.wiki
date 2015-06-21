@@ -23,7 +23,11 @@ Tools with similar functionality are:
 
   - for virgin devices (i.e. flash erased) the BSL is automatically enabled 
 
-  - for other devices the BSL can be re-enabled via the free [ST Visual Programmer](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF210568?s_searchtype=keyword) application (Windows only) by STM
+  - for other devices the BSL can be re-enabled 
+
+    - with the free [ST Visual Programmer](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF210568?s_searchtype=keyword) application (Windows only) by STM
+
+    - by uploading and running the STM8 program in subfolder "BSL_activate" using [stm8flash](https://github.com/vdudouyt/stm8flash) by Valentin Dudouyt (programmer via SWIM interface)
 
   - _STM8_serial_flasher_ by default activates the BSL after upload (see page [usage](https://github.com/gicking/STM8_serial_flasher/wiki/Using-the-Software)) 
 
@@ -37,4 +41,4 @@ Tools with similar functionality are:
 
 - for a full BSL documentation see [UM0560](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/CD00201192.pdf) by STM. The STM32 uses a very similar communication protocol, so adapting the flasher tool for STM32 should be straightforward. However, I have no board available, but please feel free to go ahead...
 
-See other Wiki pages for instructions on [building](https://github.com/gicking/STM8_serial_flasher/wiki/Building-the-Software), hardware setup, and [using](https://github.com/gicking/STM8_serial_flasher/wiki/Using-the-Software) the software. Have fun! ![:-)](http://fun.resplace.net/Emoticons/LOLLaughingOutLoad/LOL.gif)
+See other Wiki pages for instructions on [building](https://github.com/gicking/STM8_serial_flasher/wiki/Building-the-Software), [hardware setup](https://github.com/gicking/STM8_serial_flasher/wiki/Hardware-Setup), and [using](https://github.com/gicking/STM8_serial_flasher/wiki/Using-the-Software) the software. Have fun! ![:-)](http://fun.resplace.net/Emoticons/LOLLaughingOutLoad/LOL.gif)
