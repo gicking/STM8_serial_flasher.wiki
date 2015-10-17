@@ -5,7 +5,7 @@ Currently _STM8 serial flasher_ has only been tested for some operating systems 
 tested successfully with following operating systems:
 - Windows 7 Professional SP1
 - Windows Vista Home Basic SP2
-- MacOS X 10.10.1 and 10.10.3
+- MacOS X 10.10 and 10.11
 - Ubuntu 14.04 LTS
 - Raspberry Pi 1+2 Model B running Raspbian "Wheezy" (both USB and UART)
 
