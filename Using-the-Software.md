@@ -2,16 +2,16 @@ _STM8_serial_flasher_ is a commandline tool without graphical interface (yet). T
 
 `STM8_serial_flasher [-h] [-p COMx] [-b BR] [-u mode] [-f file] [-r ch] [-x] [-j] [-Q] [-q]`
 
-  -h        print this help
-  -p COMx   name of communication port (default: list all ports and query)
-  -b BR     communication baudrate in Baud (default: 230400)
-  -u mode   UART mode: 0=duplex, 1=1-wire reply, 2=2-wire reply (default: duplex)
-  -f file   name of s19 or intel-hex file to flash (default: none)
-  -r ch     reset STM8: 1=DTR line (RS232), 2=send 'Re5eT!' @ 115.2kBaud, 3=GPIO18 pin (Raspi) (default: no reset)
-  -x        don't enable ROM bootloader after upload (default: enable)
-  -j        don't jump to flash after upload (default: jump to flash)
-  -Q        don't prompt for <return> prior to upload (default: prompt)
-  -q        don't prompt for <return> prior to exit (default: prompt)
+    -h        print this help
+    -p COMx   name of communication port (default: list all ports and query)
+    -b BR     communication baudrate in Baud (default: 230400)
+    -u mode   UART mode: 0=duplex, 1=1-wire reply, 2=2-wire reply (default: duplex)
+    -f file   name of s19 or intel-hex file to flash (default: none)
+    -r ch     reset STM8: 1=DTR line (RS232), 2=send 'Re5eT!' @ 115.2kBaud, 3=GPIO18 pin (Raspi)(default: no reset)
+    -x        don't enable ROM bootloader after upload (default: enable)
+    -j        don't jump to flash after upload (default: jump to flash)
+    -Q        don't prompt for <return> prior to upload (default: prompt)
+    -q        don't prompt for <return> prior to exit (default: prompt)
 
 *Examples:* 
 
