@@ -46,11 +46,3 @@ example: Raspberry Pi B model 2 and [STM8 Discovery Board](http://www.st.com/web
 ## Notes:
 
 - the BSL can be entered only within 1s after reset. Reset can be triggered manually (reset button), via DTR (requires connection of DTR to STM8 RST pin), or via Raspberry Pi pin GPIO18
-
-- the BSL is supported by all STM8 UARTs. However, some are configured for "reply mode", which assumes a single-wire (e.g. LIN) interface with a "Rx echo" for each sent byte.
-
-  - in case of dual wires (as in above STM8 Discovery Board example), _STM8_serial_flasher_ has to echo each received byte individually, which leads to a much reduces upload speed. For options see page [usage](https://github.com/gicking/STM8_serial_flasher/wiki/Using-the-Software)
-
-  - for an overview of STM8 devices and UART modes see the [BSL reference](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/CD00201192.pdf)
-
-- for a full BSL documentation see [UM0560](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/CD00201192.pdf) by STM
