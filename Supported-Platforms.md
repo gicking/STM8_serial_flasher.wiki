@@ -1,4 +1,4 @@
-Currently _STM8 serial flasher_ has only been tested for some operating systems and a few USB<->RS232 adapters. However, since only standard COM-port routines are used, it should run without changes under all Win and POSIX platforms. In any case, below please find a list of tested operating systems and USB<->RS232 adapters. 
+Currently _STM8 serial flasher_ has only been tested for some operating systems and a few USB<->RS232 adapters. However, since only standard COM-port routines are used, it should run without changes under all Win and POSIX platforms. In any case, below please find a list of tested STM8 devices, operating systems and hardware setups. 
 
 ***
 
