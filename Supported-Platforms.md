@@ -23,5 +23,10 @@ tested successfully with STM8 devices:
 - STM8AF52AA
 - STM8S105C6 (STM8S Discovery Board)
 
+***
+
+test matrix:
+
+![test matrix](https://github.com/gicking/STM8_serial_flasher/blob/master/images/test_matrix.png)
 
 Please add to the above lists if you can verify new setups - else please drop me a note with the technical details and the corresponding error message. Thanks a lot in advance! 
