@@ -7,13 +7,21 @@ tested successfully with following operating systems:
 - Windows Vista Home Basic SP2
 - MacOS X 10.10 and 10.11
 - Ubuntu 14.04 LTS
-- Raspberry Pi 1+2 Model B running Raspbian "Wheezy" (both USB and UART)
+- Raspberry Pi 1+2 Model B running Raspbian (USB and UART)
 
 ***
 
 tested successfully with following USB<->RS232 adapter chips:
-- FTD232 ([FTDI](http://www.ftdichip.com))
-- PL2303 ([Prolific](http://www.prolific.com.tw/US/index.aspx))
-- CP2101 ([Silicon Labs](http://www.silabs.com))
+- [FTD232](http://www.ftdichip.com)
+- [PL2303](http://www.prolific.com.tw/US/index.aspx)
+- [CP2101](http://www.silabs.com)
+
+***
+
+tested successfully with STM8 devices:
+- STM8S208MB
+- STM8AF52AA
+- STM8S105C6 (STM8S Discovery Board)
+
 
 Please add to the above lists if you can verify new setups - else please drop me a note with the technical details and the corresponding error message. Thanks a lot in advance! 
