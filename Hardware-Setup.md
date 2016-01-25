@@ -2,7 +2,7 @@ To program with _STM8_serial_flasher_, serial communication between PC and STM8 
 
 # STM8 Boards with USB/RS232 to UART adapter:
 
-example: [Raspberry Pi B model 2](https://www.raspberrypi.org/) and custom STM8 board ("muBoard"):
+example: [Raspberry Pi B model 2](https://www.raspberrypi.org/) and custom STM8S / STM8A board ("muBoard"):
 
 ![RasPi2_muBoard_Setup](https://github.com/gicking/STM8_serial_flasher/blob/master/images/RasPi2_muBoard_Setup.jpg)
 
@@ -23,11 +23,11 @@ example: [Raspberry Pi B model 2](https://www.raspberrypi.org/) and custom STM8 
 
 # STM8 Boards with direct UART to UART connection:
 
-example: Raspberry Pi B model 2 and [STM8 Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword):
+example: Raspberry Pi B model 2 and [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword):
 
 ![RasPi2_Discovery_Setup](https://github.com/gicking/STM8_serial_flasher/blob/master/images/RasPi2_Discovery_Setup.jpg)
 
-1. connect the [STM8 Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) to the [Raspberry Pi](https://www.raspberrypi.org/) in the same sequence as shown below. Notes:
+1. connect the [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) to the [Raspberry Pi](https://www.raspberrypi.org/) in the same sequence as shown below. Notes:
 
   - automatic reset via GPIO18 pin requires "sudo" permissions
 
