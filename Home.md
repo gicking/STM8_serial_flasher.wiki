@@ -6,7 +6,7 @@
 - exception is some RAM code, which is required for flash programming. This code was copied from the free [_Flash Loader Demonstrator_](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257525?s_searchtype=keyword) by STM. All rights to this RAM code remain with STM. 
 
 ## Overview
-_STM8_serial_flasher_ is an application for programming the STM8 microcontroller using the built-in ROM bootloader (BSL) via RS232/USB, or UART interface. It is compatible with Windows, MacOS X and all flavours of Linux, including Raspbian. For a list of tested configurations see [supported platforms](https://github.com/gicking/STM8_serial_flasher/wiki/Supported-Platforms).
+_STM8_serial_flasher_ is an application for programming or reading out the STM8 microcontroller using the built-in ROM bootloader (BSL) via RS232/USB, or UART interface. It is compatible with Windows, MacOS X and all flavours of Linux, including Raspbian. For a list of tested configurations see [supported platforms](https://github.com/gicking/STM8_serial_flasher/wiki/Supported-Platforms).
 
 Tools with similar functionality are:
 - [_Flash Loader Demonstrator_](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257525?s_searchtype=keyword) by STM (Windows only)
@@ -15,7 +15,7 @@ Tools with similar functionality are:
 
 **Notes:**
 
-- the popular [STM8 Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) connects to the PC via SWIM (=debug) interface, so an additional USB<->UART adapter is required, e.g. [UM232R](http://de.farnell.com/ftdi/um232r/evaluationskit-usb-uart-ttl-ft232rl/dp/1146036?ost=UM232R), which is connected to the CNx pins (see [hardware setup](https://github.com/gicking/STM8_serial_flasher/wiki/Hardware-Setup))
+- the popular [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) connects to the PC via SWIM (=debug) interface, so an additional USB<->UART adapter is required, e.g. [UM232R](http://de.farnell.com/ftdi/um232r/evaluationskit-usb-uart-ttl-ft232rl/dp/1146036?ost=UM232R), which is connected to the CNx pins (see [hardware setup](https://github.com/gicking/STM8_serial_flasher/wiki/Hardware-Setup))
 
 - exception is the [Raspberry Pi](https://www.raspberrypi.org) or similar “embedded PCs“ with direct access to UART pins at the GPIO connector. For hardware setup see page [hardware setup](https://github.com/gicking/STM8_serial_flasher/wiki/Hardware-Setup).
 
