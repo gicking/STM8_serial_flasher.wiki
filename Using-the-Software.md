@@ -1,36 +1,46 @@
 _STM8_serial_flasher_ is a commandline tool without graphical interface (yet). The application is called from the command line or via shell script using the following syntax:
 
-`STM8_serial_flasher [-h] [-p port] [-b rate] [-u mode] [-f file] [-r ch] [-x] [-j] [-Q] [-q] [-v]`
+`STM8_serial_flasher [-h] [-p port] [-b rate] [-u mode] [-R ch] [-w infile] [-x] [-v] [-r start stop outfile] [-j] [-Q] [-q] [-V]`
 
-    -h        print this help
-    -p port   name of communication port (default: list all ports and query)
-    -b rate   communication baudrate in Baud (default: 230400)
-    -u mode   UART mode: 0=duplex, 1=1-wire reply, 2=2-wire reply (default: duplex)
-    -f file   name of s19 or intel-hex file to flash (default: none)
-    -r ch     reset STM8: 1=DTR line (RS232), 2=send 'Re5eT!' @ 115.2kBaud, 3=GPIO18 pin (Raspi) (default: no reset)
-    -x        don't enable ROM bootloader after upload (default: enable)
-    -j        don't jump to flash after upload (default: jump to flash)
-    -Q        don't prompt for <return> prior to upload (default: prompt)
-    -q        prompt for <return> prior to exit (default: no prompt)
-    -v        verbose output
+    -h                     print this help
+    -p port                name of communication port (default: list available ports)
+    -b rate                communication baudrate in Baud (default: 230400)
+    -u mode                UART mode: 0=duplex, 1=1-wire reply, 2=2-wire reply (default: duplex)
+    -R ch                  reset STM8: 1=DTR line (RS232), 2=send 'Re5eT!' @ 115.2kBaud (default: no reset)
+    -w infile              upload s19 or intel-hex file to flash (default: skip)
+      -x                   don't enable ROM bootloader after upload (default: enable)
+      -v                   don't verify code in flash after upload (default: verify)
+    -r start stop outfile  read memory range (in hex) to s19 file or table (default: skip)
+    -j                     don't jump to flash before exit (default: jump to flash)
+    -Q                     don't prompt for <return> prior to bootloader entry (default: prompt)
+    -q                     prompt for <return> prior to exit (default: no prompt)
+    -V                     verbose output
 
 *Examples:* 
 
-- Raspberry Pi and STM8 Discovery Board via UART pins and automatic reset via GPIO18 (see [hardware setup](https://github.com/gicking/STM8_serial_flasher/wiki/Hardware-Setup)):
+- program STM8S Discovery Board via UART pins from Raspberry Pi with reset via GPIO18 (see [hardware setup](https://github.com/gicking/STM8_serial_flasher/wiki/Hardware-Setup)):
 
-  -`STM8_serial_flasher -p /dev/ttyAMA0 -b 57600 -u 2 -f main.hex -r 3 -Q`
+  -`STM8_serial_flasher -p /dev/ttyAMA0 -b 57600 -u 2 -w main.hex -r 3 -Q`
 
-- Raspberry Pi or Linux workstation and STM8 `muBoard` via USB and manual reset:
+- program STM8S `muBoard` from Raspberry Pi or Linux workstation via USB with manual reset:
 
-  -`STM8_serial_flasher -p /dev/ttyUSB0 -f main.hex`
+  -`STM8_serial_flasher -p /dev/ttyUSB0 -w main.hex`
 
-- Raspberry Pi or Linux workstation and STM8 `muBoard` via USB and reset via command:
+- program STM8S `muBoard` from Raspberry Pi or Linux workstation via USB with reset via command:
 
-  -`STM8_serial_flasher -p /dev/ttyUSB0 -f main.hex -r 2 -Q`
+  -`STM8_serial_flasher -p /dev/ttyUSB0 -w main.hex -r 2 -Q`
 
-- Windows and STM8 `muBoard` via USB and reset via DTR:
+- program STM8S `muBoard` from Windows via USB with reset via DTR:
 
-  -`STM8_serial_flasher.exe -p COM10 -f main.hex -Q -r 1`
+  -`STM8_serial_flasher.exe -p COM10 -w main.hex -Q -r 1`
+
+- memory dump STM8S `muBoard` to Motorola-S19 file on Linux workstation via USB with manual reset and verbose output:
+
+  -`STM8_serial_flasher -p /dev/ttyUSB0 -r 0x8000 0x8FFF dump.s19 -Q -V`
+
+- memory dump STM8S `muBoard` to plain textfile on Linux workstation via USB with manual reset and verbose output:
+
+  -`STM8_serial_flasher -p /dev/ttyUSB0 -r 0x8000 0x8FFF dump.txt -Q -V`
 
 
 *Notes:*
