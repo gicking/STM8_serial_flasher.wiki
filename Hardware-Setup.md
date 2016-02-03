@@ -46,3 +46,5 @@ example: Raspberry Pi B model 2 and [STM8S Discovery Board](http://www.st.com/we
 ## Notes:
 
 - the BSL can be entered only within 1s after reset. Reset can be triggered manually (reset button), via DTR (requires connection of DTR to STM8 RST pin), or via Raspberry Pi pin GPIO18
+
+- for direct pin connections, e.g. from Raspberry Pi or a USB<->UART adapter, please assert compatible voltage levels to avoid hardware damage 
