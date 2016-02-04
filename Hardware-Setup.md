@@ -1,8 +1,10 @@
-To program with _STM8_serial_flasher_, serial communication between PC and STM8 has to be available. On the STM8 side this is via a UART, on the PC side generally via USB or RS232. Therefore an adapter between the different interfaces is required, e.g. [UM232R](http://de.farnell.com/ftdi/um232r/evaluationskit-usb-uart-ttl-ft232rl/dp/1146036?ost=UM232R). Exception is the [Raspberry Pi](https://www.raspberrypi.org) or similar “embedded PCs“ with direct access to UART pins at the GPIO connector. In this case please ensure that the voltage levels of STM8 and embedded PC are compatible, e.g. for RasPi operate the STM8 with Vdd=3.3V!
+To program via _STM8_serial_flasher_, serial communication between PC and STM8 must be possible. On the STM8 side this is via a UART, on the PC side this is generally via USB or RS232. Therefore an adapter between the different interfaces is required, e.g. [UM232R](http://de.farnell.com/ftdi/um232r/evaluationskit-usb-uart-ttl-ft232rl/dp/1146036?ost=UM232R). 
+
+Exception is the [Raspberry Pi](https://www.raspberrypi.org) or similar “embedded PCs“ with direct access to UART pins at the GPIO connector. In this case make sure that the voltage levels of STM8 and embedded PC are compatible, e.g. for RasPi operate the STM8 with Vdd=3.3V, or never connect a 5V adapter to a STM8 operating at 3.3V.
 
 # STM8 Boards with USB/RS232 to UART adapter:
 
-example: [Raspberry Pi B model 2](https://www.raspberrypi.org/) and custom STM8S / STM8A board ("muBoard"):
+example: [Raspberry Pi B model 2](https://www.raspberrypi.org/) and custom STM8S board ("muBoard"):
 
 ![RasPi2_muBoard_Setup](https://github.com/gicking/STM8_serial_flasher/blob/master/images/RasPi2_muBoard_Setup.jpg)
 
