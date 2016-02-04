@@ -1,4 +1,4 @@
-Currently _STM8 serial flasher_ has only been tested for some operating systems and a few USB<->RS232 adapters. However, since only standard COM-port routines are used, it should run without changes under all Win and POSIX platforms. In any case, below please find a list of tested STM8 devices, operating systems and hardware setups. 
+Currently _STM8 serial flasher_ has only been tested for some operating systems and a few USB-RS232 adapters. However, since only standard COM-port routines are used, it should run without changes under all Win and POSIX platforms. In any case, below please find a list of tested STM8 devices, operating systems and hardware setups. 
 
 ***
 
@@ -15,6 +15,7 @@ tested successfully with following USB<->RS232 adapter chips:
 - [FTD232](http://www.ftdichip.com)
 - [PL2303](http://www.prolific.com.tw/US/index.aspx)
 - [CP2101](http://www.silabs.com)
+- [CH340](http://www.wch.cn)
 
 ***
 
