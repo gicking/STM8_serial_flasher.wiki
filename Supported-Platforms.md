@@ -20,9 +20,9 @@ tested successfully with following USB<->RS232 adapter chips:
 ***
 
 tested successfully with STM8 devices:
-- STM8S208MB
-- STM8AF52AA
+- STM8S208MB / STM8AF52AA
 - STM8S105C6 (STM8S Discovery Board)
+- STM8L152C6 (STM8L Discovery Board)
 
 ***
 
