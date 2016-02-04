@@ -3,7 +3,7 @@
 ## License / Disclaimer
 - _STM8_serial_flasher_ and it's source code is distributed under the Apache License Version 2.0 (see [License](https://github.com/gicking/STM8_serial_flasher/blob/master/LICENSE))
 
-- exception is some RAM code, which is required for flash programming. This code was copied from the free [_Flash Loader Demonstrator_](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257525?s_searchtype=keyword) by STM. All rights to this RAM code remain with STM. 
+- exception is some RAM code, which is required for flash programming. This code is available on the [STM Homepage](http://www.st.com/web/catalog/tools/FM147/CL1794/SC1807/SS1754/PF258008). All rights to this RAM code remain with STM. 
 
 ## Overview
 _STM8_serial_flasher_ is an application for programming or reading out the STM8 microcontroller using the built-in ROM bootloader (BSL) via RS232/USB, or UART interface. It is compatible with Windows, MacOS X and all flavours of Linux, including Raspbian. For a list of tested configurations see [supported platforms](https://github.com/gicking/STM8_serial_flasher/wiki/Supported-Platforms).
@@ -15,9 +15,13 @@ Tools with similar functionality are:
 
 **Notes:**
 
-- the popular [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) connects to the PC via SWIM (=debug) interface, so an additional USB<->UART adapter is required, e.g. [UM232R](http://de.farnell.com/ftdi/um232r/evaluationskit-usb-uart-ttl-ft232rl/dp/1146036?ost=UM232R), which is connected to the CNx pins (see [hardware setup](https://github.com/gicking/STM8_serial_flasher/wiki/Hardware-Setup))
+- this tool has been tested only for a few devices (see [supported platforms](https://github.com/gicking/STM8_serial_flasher/wiki/Supported-Platforms)). Theoretically it should work for all STM8 devices, especially since STM8AF, STLUX, STNRG, STM8SPLNB are mere test variants of STM8S. And STM8AL, STM8T are test variants of STM8L. But, as said, this has not been tested, so any feedback is highly appreciated!
+
+- the popular [STM8S Discovery](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) and [STM8L Discovery](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1532/PF250636?s_searchtype=keyword) boards connect to the PC via SWIM (=debug) interface, so a separate USB-UART adapter is required to connect to the respective UART pins directly. For an example see [hardware setup](https://github.com/gicking/STM8_serial_flasher/wiki/Hardware-Setup).
 
 - exception is the [Raspberry Pi](https://www.raspberrypi.org) or similar “embedded PCs“ with direct access to UART pins at the GPIO connector. For hardware setup see page [hardware setup](https://github.com/gicking/STM8_serial_flasher/wiki/Hardware-Setup).
+
+- when directly connecting IO pins, pay special attention to compatible voltage levels, e.g. **never** connect a 5V adapter to 3.3V STM8 pins ore vice versa!
 
 - the STM8 ROM bootloader (=BSL) must be enables for uploading new code 
 
