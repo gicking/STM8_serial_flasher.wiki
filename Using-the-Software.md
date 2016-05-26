@@ -1,12 +1,13 @@
 _STM8_serial_flasher_ is a commandline tool without graphical interface (yet). The application is called from the command line or via shell script using the following syntax:
 
-`STM8_serial_flasher [-h] [-p port] [-b rate] [-u mode] [-R ch] [-w infile] [-x] [-v] [-r start stop outfile] [-j] [-Q] [-q] [-V]`
+`STM8_serial_flasher [-h] [-p port] [-b rate] [-u mode] [-R ch] [-e] [-w infile] [-x] [-v] [-r start stop outfile] [-j] [-Q] [-q] [-V]`
 
     -h                     print this help
     -p port                name of communication port (default: list available ports)
     -b rate                communication baudrate in Baud (default: 230400)
     -u mode                UART mode: 0=duplex, 1=1-wire reply, 2=2-wire reply (default: duplex)
     -R ch                  reset STM8: 1=DTR line (RS232), 2=send 'Re5eT!' @ 115.2kBaud (default: no reset)
+    -e                     erase P-flash and D-flash prior to upload (default: skip)
     -w infile              upload s19 or intel-hex file to flash (default: skip)
       -x                   don't enable ROM bootloader after upload (default: enable)
       -v                   don't verify code in flash after upload (default: verify)
